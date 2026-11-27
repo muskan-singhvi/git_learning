@@ -14,7 +14,7 @@ internet connection.
 
 In simple words: Git is a tool that keeps a record of changes in a
 project and helps developers manage different versions of their code.
-
+.
 2.  GITHUB
 
 Definition: GitHub is an online platform that hosts Git repositories and
